@@ -15,7 +15,7 @@
   ```
     切换自定义路径：
 
-     [[FilterManager instance].kmcFitler setCustomloadBundlePath:path]; //先设置路径 path 贴纸路径 如 a/b/c.bundle 路径，bundlePath 请输入a/b/即可。
+     [[FilterManager instance].kmcFitler setCustomloadBundlePath:path]; //先设置路径,假如path贴纸路径 a/b/c.bundle 路径，path请输入 a/b/ 即可。
      [[FilterManager instance].kmcFitler setCustomBundlePathMode:BundlePathMode_Custom];//并且设置自定义路径模式
        
   ```
