@@ -1,7 +1,7 @@
 
 # 1. 在线贴纸
 
-## 1.1 贴纸管理类KMCFilterManager
+## 1.1 贴纸KMCFilter
 
    + **拉取贴纸索引信息**  
 
