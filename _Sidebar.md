@@ -3,5 +3,5 @@
 ### 1.1 [[鉴权|https://github.com/ksvcmc/KMCFuFilter_iOS/wiki/auth]]
 ### 1.2 [[common api|]
 ### 1.3 [[贴纸|https://github.com/ksvcmc/KMCFuFilter_iOS/wiki/stickerDemo]]
-### 1.4 [[美颜|]]
+### 1.4 [[美颜|https://github.com/ksvcmc/KMCFuFilter_iOS/wiki/beauty]]
 ## 2. [[接入流程|https://github.com/ksvcmc/KMCFuFilter_iOS/wiki/token_apply]]
