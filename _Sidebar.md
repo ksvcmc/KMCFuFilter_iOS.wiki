@@ -1,6 +1,6 @@
 # [[Home|Home]]
 ## 1. 接口说明
-### 1.1 [[鉴权|]]
+### 1.1 [[鉴权|https://github.com/ksvcmc/KMCFuFilter_iOS/wiki/auth]]
 ### 1.2 [[common api|]
 ### 1.3 [[贴纸|https://github.com/ksvcmc/KMCFuFilter_iOS/wiki/stickerDemo]]
 ### 1.4 [[美颜|]]
